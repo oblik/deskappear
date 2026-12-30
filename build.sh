@@ -17,6 +17,7 @@ install -m 644 AppIcon.icns "$APP/Contents/Resources/icon.icns"
 install -m 644 looks-compact/look-*.webp App/oblik.svg "$APP/Contents/Resources/"
 sed -e "s/@NAME@/$NAME/g" -e "s/@BUNDLE_ID@/$BUNDLE_ID/g" -e "s/@VERSION@/$VERSION/g" \
     -e "s/@BUILD@/$BUILD/g" -e "s/@MIN_MACOS@/$MIN_MACOS/g" -e "s/@COPYRIGHT@/$COPYRIGHT/g" \
+    -e "s|@UPDATE_ADDRESS@|$UPDATE_ADDRESS|g" -e "s|@UPDATE_KEY@|$UPDATE_KEY|g" \
     App/Info.plist > "$APP/Contents/Info.plist"
 plutil -lint -s "$APP/Contents/Info.plist"
 

@@ -14,6 +14,8 @@
 <key>LSMinimumSystemVersion</key><string>@MIN_MACOS@</string>
 <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
 <key>NSHumanReadableCopyright</key><string>@COPYRIGHT@</string>
+<key>UpdateAddress</key><string>@UPDATE_ADDRESS@</string>
+<key>UpdateKey</key><string>@UPDATE_KEY@</string>
 <key>LSUIElement</key><true/>
 <key>CFBundleURLTypes</key><array><dict>
 <key>CFBundleURLName</key><string>@BUNDLE_ID@</string>
